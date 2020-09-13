@@ -1,6 +1,6 @@
-[Home](https://github.com/PintTheDragon/EasyEvents/wiki/Home)
+## Wiki:
 
-***
+* [Home](https://github.com/PintTheDragon/EasyEvents/wiki/Home)
 
 ## Commands:
 
