@@ -13,4 +13,4 @@ createclass HCZScientist 6
 spawn g:HCZScientist,20 6
 teleport g:HCZScientist,HCZ_ARMORY
 ```
-For more details on using the ``createclass`` command, go here.
+For more details on using the ``createclass`` command, go [here](https://github.com/PintTheDragon/EasyEvents/wiki/CreateClass).
