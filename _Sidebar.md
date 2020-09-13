@@ -12,3 +12,4 @@
 * [Teleport](https://github.com/PintTheDragon/EasyEvents/wiki/Teleport)
 * [CreateClass](https://github.com/PintTheDragon/EasyEvents/wiki/CreateClass)
 * [ClearItems](https://github.com/PintTheDragon/EasyEvents/wiki/ClearItems)
+* [Give](https://github.com/PintTheDragon/EasyEvents/wiki/Give)
