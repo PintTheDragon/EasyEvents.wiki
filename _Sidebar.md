@@ -2,6 +2,6 @@
 
 ***
 
-Commands:
+## Commands:
 
 * [Spawn](https://github.com/PintTheDragon/EasyEvents/wiki/Spawn)
