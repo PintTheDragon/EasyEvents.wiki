@@ -1,3 +1,3 @@
-[https://github.com/PintTheDragon/EasyEvents/wiki/Home](Home)
+[Home](https://github.com/PintTheDragon/EasyEvents/wiki/Home)
 Commands
-[https://github.com/PintTheDragon/EasyEvents/wiki/Spawn](Spawn)
+[Spawn](https://github.com/PintTheDragon/EasyEvents/wiki/Spawn)
