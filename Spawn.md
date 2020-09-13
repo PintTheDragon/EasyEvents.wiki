@@ -14,10 +14,14 @@ If you want to spawn every player in as either a Class-D or a Scientist (with a 
 spawn 1,50 6,50
 ```
 
+***
+
 You can use this command if you want to spawn everyone in as SCP-173:
 ```
 spawn 0,100
 ```
+
+***
 
 And if you want to keep 10% of the players as Class-D, you can use this:
 ```
