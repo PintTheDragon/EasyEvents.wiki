@@ -1,6 +1,7 @@
 ## Wiki:
 
 * [Home](https://github.com/PintTheDragon/EasyEvents/wiki/Home)
+* [Custom Classes](https://github.com/PintTheDragon/EasyEvents/wiki/Custom-Classes)
 
 ## Commands:
 
