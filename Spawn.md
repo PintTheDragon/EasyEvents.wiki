@@ -2,7 +2,7 @@
 
 Spawn is one of the most basic commands that you'll probably use in most events you create. The spawn command allows you to modify the spawn chances for different roles (this overrides default spawning). Here's how it looks:
 ```
-spawn classId,chance [classId,chance] [classId,chance] [classId]
+spawn classId,chance [classId,chance classId,chance...] [classId]
 ```
 The first (and only required) argument for this command is ``classId,chance``. The first part (``classId``) is the ID of the class that you want to set the spawn chance for. Here is a list that tells you the ID of every role in the game. The second part (``chance``) is the percentage of players that will get that role. This number can be anywhere from 1 to 100.
 
