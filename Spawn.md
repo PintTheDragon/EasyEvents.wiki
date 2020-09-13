@@ -38,3 +38,5 @@ For the spawn command to work, your chances cannot exceed 100, and must be equal
 The maximum chance a single argument can be set to is 100%, and the minimum is 1%.
 
 Class IDs range from 0 to 17, so your ``classId`` should be in that range.
+
+You can only run the spawn command once, so put all of your spawns into the same command.
