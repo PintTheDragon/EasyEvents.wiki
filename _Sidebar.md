@@ -9,3 +9,4 @@
 * [RoundLock](https://github.com/PintTheDragon/EasyEvents/wiki/RoundLock)
 * [Detonate](https://github.com/PintTheDragon/EasyEvents/wiki/Detonate)
 * [Teleport](https://github.com/PintTheDragon/EasyEvents/wiki/Teleport)
+* [CreateClass](https://github.com/PintTheDragon/EasyEvents/wiki/CreateClass)
