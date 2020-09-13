@@ -11,3 +11,4 @@
 * [Detonate](https://github.com/PintTheDragon/EasyEvents/wiki/Detonate)
 * [Teleport](https://github.com/PintTheDragon/EasyEvents/wiki/Teleport)
 * [CreateClass](https://github.com/PintTheDragon/EasyEvents/wiki/CreateClass)
+* [ClearItems](https://github.com/PintTheDragon/EasyEvents/wiki/ClearItems)
