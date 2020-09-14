@@ -13,3 +13,4 @@
 * [CreateClass](https://github.com/PintTheDragon/EasyEvents/wiki/CreateClass)
 * [ClearItems](https://github.com/PintTheDragon/EasyEvents/wiki/ClearItems)
 * [Give](https://github.com/PintTheDragon/EasyEvents/wiki/Give)
+* [Infect](https://github.com/PintTheDragon/EasyEvents/wiki/Infect)
