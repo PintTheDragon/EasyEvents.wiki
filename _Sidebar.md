@@ -14,3 +14,4 @@
 * [ClearItems](https://github.com/PintTheDragon/EasyEvents/wiki/ClearItems)
 * [Give](https://github.com/PintTheDragon/EasyEvents/wiki/Give)
 * [Infect](https://github.com/PintTheDragon/EasyEvents/wiki/Infect)
+* [Scale](https://github.com/PintTheDragon/EasyEvents/wiki/Scale)
