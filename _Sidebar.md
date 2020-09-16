@@ -16,3 +16,4 @@
 * [Infect](https://github.com/PintTheDragon/EasyEvents/wiki/Infect)
 * [Scale](https://github.com/PintTheDragon/EasyEvents/wiki/Scale)
 * [HP](https://github.com/PintTheDragon/EasyEvents/wiki/HP)
+* [DisableDecontamination](https://github.com/PintTheDragon/EasyEvents/wiki/DisableDecontamination)
