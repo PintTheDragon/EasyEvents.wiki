@@ -18,3 +18,4 @@
 * [HP](https://github.com/PintTheDragon/EasyEvents/wiki/HP)
 * [DisableDecontamination](https://github.com/PintTheDragon/EasyEvents/wiki/DisableDecontamination)
 * [Last](https://github.com/PintTheDragon/EasyEvents/wiki/Last)
+* [Lights](https://github.com/PintTheDragon/EasyEvents/wiki/Lights)
