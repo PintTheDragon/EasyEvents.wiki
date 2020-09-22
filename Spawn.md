@@ -33,7 +33,7 @@ spawn 0,90,0 1
 ```
 
 ## Limitations
-For the spawn command to work, your chances cannot exceed 100, and must be equal to 100 if you do not define a class for the remaining players to be set to.
+For the spawn command to work, your chances cannot exceed 100.
 
 The maximum chance a single argument can be set to is 100%, and the minimum is 1%.
 
