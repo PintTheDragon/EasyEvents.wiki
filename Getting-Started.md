@@ -19,3 +19,12 @@ spawn 0,100
 //Start the warhead
 detonate
 ```
+
+## Classes
+In almost every command, you will see an argument that looks something like ``classId``. This is used to allow you to limit a command to only affect a specific class. This argument accepts three types of parameters:
+
+Class IDs - Class IDs are either numerical IDs, or the names of the classes. For example, you can use either ``ClassD`` or ``1`` to spawn a Class-D.
+
+Custom Classes - Custom Classes are classes that you create yourself, to allow you to have more advanced selection. You can view more information about them [here](https://github.com/PintTheDragon/EasyEvents/wiki/Custom-Classes).
+
+Special Classes - Special Classes are built-in selectors that are more powerful than Class IDs or Custom Classes. They allow you to select things like all players, all players of a certain team, etc. You can view each selector [here](https://github.com/PintTheDragon/EasyEvents/wiki/Special-Classes).
